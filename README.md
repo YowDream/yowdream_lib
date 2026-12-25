@@ -1,8 +1,5 @@
----
-Description: One library for every yowdream script on FiveM and RedM.
----
-
 # yowdream_lib
+## One library for every yowdream script on FiveM and RedM.
 
 This library gives you a framework bridge, safe networking, money and item transactions, twelve player interfaces, a western set of its own for RedM, and a set of everyday functions, all behind one global named `yd`.
 

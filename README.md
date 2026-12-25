@@ -1,6 +1,5 @@
 ---
-description: One library for every yowdream script on FiveM and RedM.
-icon: cube
+Description: One library for every yowdream script on FiveM and RedM.
 ---
 
 # yowdream_lib
